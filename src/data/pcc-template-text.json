@@ -5,10 +5,18 @@
     {
       "id": "tender-instructions",
       "name": "投標須知範本",
-      "latestVersion": "1150727",
+      "latestVersion": "1151228",
       "latestTextPath": "src/data/pcc-template-text/latest/tender-instructions.txt",
-      "latestTextSha256": "dd30cbf7f82d9aee516514c7b88230b5f9b5eafc3e4692d94b7241d9cffe2103",
+      "latestTextSha256": "a3cb00ea408fce17c9f2e41f30decd1753ef3da5d392a804b8aa21229e7d1640",
       "versions": [
+        {
+          "version": "1151228",
+          "textPath": "src/data/pcc-template-text/versions/tender-instructions/1151228.txt",
+          "textSha256": "a3cb00ea408fce17c9f2e41f30decd1753ef3da5d392a804b8aa21229e7d1640",
+          "lineCount": 457,
+          "sourceOdtPath": "official-templates/tender-instructions/1151228/tender-instructions.odt",
+          "sourceOdtSha256": "ddb4aed163e602de1e90962ce784761b85eabfc091d638d5fb8b227c00a1e98b"
+        },
         {
           "version": "1150727",
           "textPath": "src/data/pcc-template-text/versions/tender-instructions/1150727.txt",

@@ -6,8 +6,38 @@
       "id": "tender-instructions",
       "name": "投標須知範本",
       "detailUrl": "https://www.pcc.gov.tw/content/index?type=C&eid=9808&lang=1",
-      "latestObservedVersion": "1150727",
+      "latestObservedVersion": "1151228",
       "versions": [
+        {
+          "version": "1151228",
+          "title": "投標須知範本（1151228）",
+          "files": [
+            {
+              "format": "doc",
+              "path": "official-templates/tender-instructions/1151228/tender-instructions.doc",
+              "sha256": "d915cf57ae0c92ec89666baeda280516927395ba361b2530565aa092a00be871",
+              "size": 118784,
+              "sourceUrl": "https://www.pcc.gov.tw/downloadFile?fpath=YXJ0aWNsZS8xNzk4NDM3MzQ1MTk2LmRvYw%3D%3D&sname=%E6%8A%95%E6%A8%99%E9%A0%88%E7%9F%A5%E7%AF%84%E6%9C%AC%EF%BC%881151228%EF%BC%89.doc",
+              "officialFilename": "投標須知範本（1151228）.doc"
+            },
+            {
+              "format": "odt",
+              "path": "official-templates/tender-instructions/1151228/tender-instructions.odt",
+              "sha256": "ddb4aed163e602de1e90962ce784761b85eabfc091d638d5fb8b227c00a1e98b",
+              "size": 62397,
+              "sourceUrl": "https://www.pcc.gov.tw/downloadFile?fpath=YXJ0aWNsZS8xNzk4NDM3MzQ1MTk2Lm9kdA%3D%3D&sname=%E6%8A%95%E6%A8%99%E9%A0%88%E7%9F%A5%E7%AF%84%E6%9C%AC%EF%BC%881151228%EF%BC%89.odt",
+              "officialFilename": "投標須知範本（1151228）.odt"
+            },
+            {
+              "format": "pdf",
+              "path": "official-templates/tender-instructions/1151228/tender-instructions.pdf",
+              "sha256": "ec3e258906a9790451418cd8507cc4924c21d433925ec380856c7eb5301d405b",
+              "size": 647230,
+              "sourceUrl": "https://www.pcc.gov.tw/downloadFile?fpath=YXJ0aWNsZS8xNzk4NDM3MzQ1MTk2LnBkZg%3D%3D&sname=%E6%8A%95%E6%A8%99%E9%A0%88%E7%9F%A5%E7%AF%84%E6%9C%AC%EF%BC%881151228%EF%BC%89.pdf",
+              "officialFilename": "投標須知範本（1151228）.pdf"
+            }
+          ]
+        },
         {
           "version": "1150727",
           "title": "投標須知範本（1150727）",
